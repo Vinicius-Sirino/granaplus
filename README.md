@@ -35,6 +35,18 @@ API REST para gestão financeira pessoal, com lançamento manual de transações
 
 ---
 
+## Recursos e Ferramentas
+
+As tecnologias e ferramentas previstas para o desenvolvimento do Grana+ foram selecionadas considerando eficiência, custo zero de licenciamento e familiaridade da equipe:
+
+- **Frontend:** HTML5, CSS3 e JavaScript puro, priorizando leveza, responsividade para computadores e tablets e conformidade com as diretrizes de acessibilidade WCAG 2.1 AA. *(previsto — ainda não implementado)*
+- **Backend:** Java com Spring Boot, responsável pela arquitetura da API, regras de negócio, autenticação e criptografia de senhas (hashing). *(Fase 1 implementada; autenticação com JWT prevista para a Fase 2)*
+- **Banco de Dados:** PostgreSQL, previsto para o armazenamento relacional e seguro de usuários, transações, categorias e metas financeiras. *(Fase 1 usa H2 em memória para validação local; migração prevista)*
+- **Segurança:** Protocolo HTTPS para criptografia em trânsito e hashing padrão da indústria para proteção de credenciais em repouso. *(BCrypt já implementado; HTTPS será configurado no ambiente de produção)*
+- **Controle de Versão:** Git e GitHub para versionamento colaborativo do código-fonte. *(em uso)*
+
+---
+
 ## Arquitetura
 
 O código está organizado em camadas dentro do pacote `com.granaplus.api`:
